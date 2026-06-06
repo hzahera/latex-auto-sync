@@ -20,6 +20,11 @@ save (debounced), and makes a best-effort push when you close the window. Built 
 researchers who want versioned, collaborative LaTeX without leaving their editor or
 paying for a hosted service.
 
+> **📦 Installed manually as a `.vsix` — not on the VS Code Marketplace.**
+> Download the latest `.vsix` from the [Releases](../../releases) page and install
+> it from inside VS Code (see [Install](#install) below). It is not published to
+> the Marketplace, so you won't find it by searching Extensions.
+
 ## Features
 
 - **Pull on open** — grabs collaborators' changes when the workspace loads.
