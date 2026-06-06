@@ -1,0 +1,132 @@
+{
+  "name": "latex-auto-sync",
+  "displayName": "LaTeX Auto Sync",
+  "description": "Auto-pulls LaTeX changes on open and auto-commits/pushes to GitHub on save and on close.",
+  "version": "0.2.1",
+  "publisher": "your-publisher-id",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/latex-auto-sync.git"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other",
+    "SCM Providers"
+  ],
+  "keywords": [
+    "latex",
+    "git",
+    "github",
+    "sync",
+    "auto-commit"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "latexAutoSync.syncNow",
+        "title": "LaTeX Auto Sync: Sync Now (pull + commit + push)"
+      },
+      {
+        "command": "latexAutoSync.pull",
+        "title": "LaTeX Auto Sync: Pull"
+      },
+      {
+        "command": "latexAutoSync.push",
+        "title": "LaTeX Auto Sync: Commit & Push"
+      },
+      {
+        "command": "latexAutoSync.toggleAutoPush",
+        "title": "LaTeX Auto Sync: Toggle Auto-Push on Save"
+      }
+    ],
+    "configuration": {
+      "title": "LaTeX Auto Sync",
+      "properties": {
+        "latexAutoSync.remote": {
+          "type": "string",
+          "default": "origin",
+          "description": "Git remote to sync with."
+        },
+        "latexAutoSync.branch": {
+          "type": "string",
+          "default": "",
+          "description": "Branch to sync. Leave empty to use the current branch."
+        },
+        "latexAutoSync.pullOnOpen": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically pull when the workspace opens."
+        },
+        "latexAutoSync.autoPushOnSave": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically commit and push after a file is saved (debounced)."
+        },
+        "latexAutoSync.pushOnClose": {
+          "type": "boolean",
+          "default": true,
+          "description": "Attempt to commit and push when VS Code closes. Note: VS Code allows ~5s for this, so a slow push may be cut off."
+        },
+        "latexAutoSync.debounceSeconds": {
+          "type": "number",
+          "default": 10,
+          "description": "Seconds to wait after the last save before auto-committing."
+        },
+        "latexAutoSync.commitMessage": {
+          "type": "string",
+          "default": "Update ${files}",
+          "description": "Commit message template. ${files} = changed file names, ${date} = timestamp."
+        },
+        "latexAutoSync.pullStrategy": {
+          "type": "string",
+          "enum": [
+            "rebase",
+            "merge"
+          ],
+          "default": "rebase",
+          "description": "How to integrate remote changes when pulling. Rebase uses --autostash and aborts safely on conflict."
+        },
+        "latexAutoSync.manageGitignore": {
+          "type": "boolean",
+          "default": true,
+          "description": "Maintain a managed block of LaTeX build artifacts (.aux, .log, .pdf-aux, etc.) in .gitignore."
+        },
+        "latexAutoSync.backgroundPullMinutes": {
+          "type": "number",
+          "default": 5,
+          "description": "Pull from the remote every N minutes to pick up collaborators' changes. Set to 0 to disable."
+        },
+        "latexAutoSync.compileBeforePush": {
+          "type": "boolean",
+          "default": false,
+          "description": "Run a LaTeX build before pushing and skip the push if it fails."
+        },
+        "latexAutoSync.compileCommand": {
+          "type": "string",
+          "default": "latexmk -pdf",
+          "description": "Command used when compileBeforePush is enabled."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run package",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "tsc -p ./",
+    "lint": "eslint src --ext ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20.x",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.4.0"
+  }
+}
