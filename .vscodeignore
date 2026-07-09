@@ -6,3 +6,4 @@ tsconfig.json
 .vscode-test/**
 node_modules/**
 PUBLISHING.md
+.claude/**

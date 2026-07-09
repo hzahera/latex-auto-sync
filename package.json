@@ -3,13 +3,21 @@
   "displayName": "LaTeX Auto Sync",
   "description": "Auto-pulls LaTeX changes on open and auto-commits/pushes to GitHub on save and on close.",
   "version": "0.2.1",
-  "publisher": "your-publisher-id",
+  "publisher": "hamadazahera",
+  "author": {
+    "name": "hzahera",
+    "email": "hamada.zahera@uni-paderborn.de"
+  },
   "license": "MIT",
   "icon": "images/icon.png",
   "repository": {
     "type": "git",
-    "url": "https://github.com/your-username/latex-auto-sync.git"
+    "url": "https://github.com/hzahera/latex-auto-sync.git"
   },
+  "bugs": {
+    "url": "https://github.com/hzahera/latex-auto-sync/issues"
+  },
+  "homepage": "https://github.com/hzahera/latex-auto-sync#readme",
   "engines": {
     "vscode": "^1.85.0"
   },
