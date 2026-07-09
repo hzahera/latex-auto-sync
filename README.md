@@ -9,7 +9,9 @@
 </p>
 
 <p align="center">
-  <img alt="version" src="https://img.shields.io/badge/version-0.2.1-blue"/>
+  <a href="https://marketplace.visualstudio.com/items?itemName=hamadazahera.latex-auto-sync">
+    <img alt="Marketplace version" src="https://img.shields.io/visual-studio-marketplace/v/hamadazahera.latex-auto-sync?label=marketplace&color=blue"/>
+  </a>
   <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-%5E1.85-007ACC?logo=visualstudiocode"/>
   <img alt="license" src="https://img.shields.io/badge/license-MIT-green"/>
 </p>
@@ -20,10 +22,9 @@ save (debounced), and makes a best-effort push when you close the window. Built 
 researchers who want versioned, collaborative LaTeX without leaving their editor or
 paying for a hosted service.
 
-> **📦 Installed manually as a `.vsix` — not on the VS Code Marketplace.**
-> Download the latest `.vsix` from the [Releases](../../releases) page and install
-> it from inside VS Code (see [Install](#install) below). It is not published to
-> the Marketplace, so you won't find it by searching Extensions.
+> **📦 Available on the VS Code Marketplace.**
+> Search for "LaTeX Auto Sync" in the Extensions panel, or install directly from the
+> [Marketplace listing](https://marketplace.visualstudio.com/items?itemName=hamadazahera.latex-auto-sync).
 
 ## Features
 
@@ -43,15 +44,20 @@ paying for a hosted service.
 
 ## Install
 
-This extension is distributed as a `.vsix` (not on the Marketplace). To install:
+**From the Marketplace (recommended):** open the **Extensions** panel in VS Code
+(`Cmd/Ctrl+Shift+X`), search for "LaTeX Auto Sync", and click **Install**. Or install
+from the command line:
 
-1. Download `latex-auto-sync-0.2.1.vsix` from the
-   [Releases](../../releases) page (or build it yourself — see below).
-2. In VS Code: open the **Extensions** panel (`Cmd/Ctrl+Shift+X`) → click the
-   **`...`** menu → **Install from VSIX…** → pick the file.
-3. Reload VS Code when prompted.
+```bash
+code --install-extension hamadazahera.latex-auto-sync
+```
 
-Command-line alternative:
+Or use the [Marketplace listing](https://marketplace.visualstudio.com/items?itemName=hamadazahera.latex-auto-sync) directly.
+
+**From a `.vsix` (manual):** if you'd rather sideload a specific build, download
+`latex-auto-sync-0.2.1.vsix` from the [Releases](../../releases) page (or build it
+yourself — see below), then in VS Code open the **Extensions** panel → click the
+**`...`** menu → **Install from VSIX…** → pick the file. Command-line alternative:
 
 ```bash
 code --install-extension latex-auto-sync-0.2.1.vsix

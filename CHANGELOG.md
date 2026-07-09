@@ -1,5 +1,9 @@
 # Change Log
 
+## 0.2.1
+
+- Published to the VS Code Marketplace as `hamadazahera.latex-auto-sync`.
+
 ## 0.2.0
 
 - Conflict-safe pulls: `--autostash` + automatic rebase abort, with a prompt to

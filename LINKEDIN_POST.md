@@ -26,7 +26,8 @@ No subscription, no lock-in — your work lives in a repo you own.
 Developed by researchers, for researchers. It's open source (MIT) and I'd love
 your feedback, issues, and PRs.
 
-🔗 GitHub: https://github.com/<your-username>/latex-auto-sync
+🔗 Marketplace: https://marketplace.visualstudio.com/items?itemName=hamadazahera.latex-auto-sync
+🔗 GitHub: https://github.com/hzahera/latex-auto-sync
 
 #LaTeX #AcademicWriting #OpenSource #VSCode #Research #PhD #Git #ResearchTools
 
@@ -46,14 +47,13 @@ source (MIT).
 
 Developed by researchers, for researchers — feedback and PRs welcome 👇
 
-🔗 https://github.com/<your-username>/latex-auto-sync
+🔗 https://marketplace.visualstudio.com/items?itemName=hamadazahera.latex-auto-sync
 
 #LaTeX #Research #OpenSource #VSCode #AcademicTwitter #PhDLife
 
 ---
 
 **Notes before posting**
-- Replace `<your-username>` with your GitHub handle once the repo is live.
 - LinkedIn doesn't render Markdown — the emojis and line breaks carry the
   formatting. Copy the plain text of whichever option you pick.
 - Consider attaching the icon (images/icon.png) or a short screen-recording of

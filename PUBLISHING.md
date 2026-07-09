@@ -1,5 +1,9 @@
 # Publishing LaTeX Auto Sync
 
+> **Status:** live on the VS Code Marketplace as
+> [`hamadazahera.latex-auto-sync`](https://marketplace.visualstudio.com/items?itemName=hamadazahera.latex-auto-sync).
+> The steps below are kept for reference when publishing updates or a new extension.
+
 Two marketplaces matter: the **VS Code Marketplace** (Microsoft, used by VS Code)
 and **Open VSX** (used by VSCodium, Cursor, Gitpod, code-server). Publish to both
 if you want maximum reach. Both use the same `.vsix` package and the `vsce` /
@@ -39,7 +43,7 @@ The VS Code Marketplace authenticates through Azure DevOps.
 ## 3. Log in with vsce
 
 ```bash
-vsce login your-publisher-id
+vsce login hamadazahera
 # paste the PAT when prompted
 ```
 
@@ -63,14 +67,14 @@ vsce publish minor     # 0.1.0 -> 0.2.0
 ```
 
 The listing goes live within a minute or two at
-`https://marketplace.visualstudio.com/items?itemName=your-publisher-id.latex-auto-sync`.
+[`https://marketplace.visualstudio.com/items?itemName=hamadazahera.latex-auto-sync`](https://marketplace.visualstudio.com/items?itemName=hamadazahera.latex-auto-sync).
 
 ## 6. (Optional) Publish to Open VSX
 
 1. Sign in at <https://open-vsx.org> with GitHub and create an access token.
 2. Create a namespace matching your publisher ID:
    ```bash
-   ovsx create-namespace your-publisher-id -p <openvsx-token>
+   ovsx create-namespace hamadazahera -p <openvsx-token>
    ```
 3. Publish:
    ```bash
